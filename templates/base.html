@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}Keesha Mortgage Vault{% endblock %}</title>
+
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'CSS/styles.css' %}">
+
+    {% block extra_css %}{% endblock %}
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <a href="/" class="logo">Keesha Mortgage Vault</a>
+
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/accounts/">Accounts</a></li>
+            <li><a href="/mortgages/">Mortgages</a></li>
+            <li><a href="/consultations/">Consultations</a></li>
+            <li><a href="/documents/">Documents</a></li>
+            <li><a href="/enquiries/">Enquiries</a></li>
+            <li><a href="/dashboard/">Dashboard</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    {% block content %}
+    {% endblock %}
+</main>
+
+<footer>
+    <p>&copy; 2027 Keesha Mortgage Vault. All rights reserved.</p>
+</footer>
+
+{% block extra_js %}{% endblock %}
+</body>
+</html>

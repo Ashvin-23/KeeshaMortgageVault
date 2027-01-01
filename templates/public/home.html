@@ -1,12 +1,15 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Keesha Mortgage Vault</title>
-</head>
-<body>
+{% extends 'base.html' %}
+
+{% block title %}Home | Keesha Mortgage Vault{% endblock %}
+
+{% block content %}
+
+<section class="hero">
     <h1>Welcome to Keesha Mortgage Vault</h1>
-    <p>Your trusted mortgage management platform.</p>
-</body>
-</html>
+
+    <p>Your trusted platform for mortgage management.</p>
+
+    <a href="/mortgages/">Explore Mortgage Options</a>
+</section>
+
+{% endblock %}
